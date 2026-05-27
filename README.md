@@ -1,7 +1,7 @@
 <div>
   <h1>Marcus Mazza - Desenvolvedor FullStack</h1>
   <a href="https://github.com/m-mazza/">
-    <img src="https://github-readme-stats.vercel.app/api?username=m-mazza&show_icons=true&theme=dark#gh-dark-mode-only">
+    <!-- <img src="https://github-readme-stats.vercel.app/api?username=m-mazza&show_icons=true&theme=dark#gh-dark-mode-only"> -->
   </a>
 </div>
 
